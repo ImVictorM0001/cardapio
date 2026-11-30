@@ -22,6 +22,7 @@ function render(){
   document.title=L.nome+" | Cardápio";
   document.documentElement.style.setProperty("--cor",L.cor||"#d9480f");
   var ab=aberto(), h="";
+  if(L.demo) h+='<div style="background:#fff3bf;color:#5c4400;font-size:13px;padding:9px 14px;text-align:center">Demonstração feita para <b>'+esc(L.nome)+'</b> · itens e preços ilustrativos. Faça um pedido de teste: ele chega no WhatsApp da loja.</div>';
   h+='<header class="topo"><div class="wrap"><h1>'+esc(L.nome)+'</h1>';
   if(L.descricao) h+='<p>'+esc(L.descricao)+'</p>';
   if(L.endereco) h+='<p>📍 '+esc(L.endereco)+'</p>';
@@ -144,6 +145,7 @@ function abasScroll(){
   };
 }
 
-fetch("loja.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){L=d;render()})
+var chave=new URLSearchParams(location.search).get("l")||(window.CZ_SLUG?decodeURIComponent(location.pathname.split("/").filter(Boolean).pop()||"").toLowerCase():null);
+fetch(chave?(window.CZ_SLUG?"/demo/lojas.json":"lojas.json"):"loja.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){L=chave?d[chave]:d;if(!L||chave==="_t")throw 0;if(L.t&&d._t)L=Object.assign({},d._t[L.t],L);render()})
 .catch(function(){document.body.innerHTML='<p style="padding:40px;text-align:center">Não foi possível carregar o cardápio.</p>'});
 })();
