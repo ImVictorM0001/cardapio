@@ -1,0 +1,32 @@
+{
+ "nome":"Lanchonete Exemplo",
+ "descricao":"Hambúrguer artesanal, porções e açaí",
+ "endereco":"Uberlândia - MG",
+ "whatsapp":"5534999999999",
+ "cor":"#d9480f",
+ "horarios":{"0":["18:00","23:30"],"1":null,"2":["18:00","23:30"],"3":["18:00","23:30"],"4":["18:00","23:30"],"5":["18:00","00:30"],"6":["18:00","00:30"]},
+ "textoHorario":"abre às 18h (fecha às segundas)",
+ "taxaEntrega":6,
+ "pedidoMinimo":20,
+ "pagamentos":["Pix","Cartão","Dinheiro"],
+ "categorias":[
+  {"nome":"Hambúrgueres","itens":[
+   {"nome":"X-Burger","desc":"Pão brioche, blend 150g, queijo prato e maionese da casa","preco":22},
+   {"nome":"X-Bacon","desc":"Blend 150g, bacon crocante, cheddar e cebola caramelizada","preco":27},
+   {"nome":"X-Tudo","desc":"Blend 150g, ovo, bacon, presunto, queijo, alface, tomate e milho","preco":31}
+  ]},
+  {"nome":"Porções","itens":[
+   {"nome":"Batata frita (500g)","desc":"Com cheddar e bacon","preco":28},
+   {"nome":"Mandioca frita","desc":"Porção para 2 pessoas","preco":24}
+  ]},
+  {"nome":"Açaí","itens":[
+   {"nome":"Açaí 500ml","desc":"Com 3 acompanhamentos à escolha (informe na observação)","preco":19},
+   {"nome":"Açaí 700ml","desc":"Com 4 acompanhamentos à escolha","preco":25}
+  ]},
+  {"nome":"Bebidas","itens":[
+   {"nome":"Refrigerante lata","preco":6},
+   {"nome":"Coca-Cola 2L","preco":14},
+   {"nome":"Suco natural 500ml","desc":"Laranja, limão ou maracujá","preco":9}
+  ]}
+ ]
+}
