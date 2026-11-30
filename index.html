@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CardápioZap | Cardápio digital com pedido no WhatsApp</title>
+<meta name="description" content="Cardápio digital para lanchonetes e restaurantes. O cliente monta o pedido e ele chega pronto no seu WhatsApp. R$ 29,90/mês, sem comissão.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1d1d1f;background:#fff;line-height:1.5}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:18px 0;font-weight:800;font-size:20px;letter-spacing:-.4px}
+header span{color:#1fa855}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:30px 0 60px}
+h1{font-size:44px;line-height:1.08;letter-spacing:-1.2px}
+.hero p{font-size:19px;color:#55555a;margin:18px 0 26px}
+.cta{display:inline-block;background:#1fa855;color:#fff;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:12px;font-size:17px}
+.cta2{display:inline-block;margin-left:10px;color:#1d1d1f;font-weight:600;padding:15px 8px}
+.fone{border:10px solid #1d1d1f;border-radius:36px;overflow:hidden;height:560px;max-width:300px;margin:0 auto;box-shadow:0 20px 60px rgba(0,0,0,.15)}
+.fone iframe{border:0;width:100%;height:100%}
+.sec{padding:56px 0;border-top:1px solid #eee}
+h2{font-size:30px;letter-spacing:-.6px;margin-bottom:24px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.c{background:#f6f5f3;border-radius:16px;padding:22px}
+.c b{display:block;font-size:17px;margin-bottom:6px}
+.c p{color:#55555a;font-size:15px}
+.preco{background:#0f1f17;color:#fff;border-radius:22px;padding:36px;text-align:center}
+.preco .v{font-size:56px;font-weight:800;letter-spacing:-1.5px}
+.preco .v small{font-size:20px;font-weight:600;opacity:.7}
+.preco ul{list-style:none;margin:20px auto 26px;max-width:360px;text-align:left}
+.preco li{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.preco li:before{content:"✓  ";color:#5ee08f;font-weight:800}
+footer{padding:30px 0;color:#88888d;font-size:13px;text-align:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr}h1{font-size:34px}.g3{grid-template-columns:1fr}.cta2{display:block;margin:8px 0 0}}
+</style></head><body>
+<div class="w">
+<header>Cardápio<span>Zap</span></header>
+<section class="hero">
+<div>
+<h1>Seu cardápio no celular do cliente. O pedido chega pronto no seu WhatsApp.</h1>
+<p>Chega de mandar foto do cardápio e anotar pedido picado em mensagem. O cliente escolhe, monta o carrinho e envia — com itens, endereço, pagamento e troco já organizados.</p>
+<a class="cta" id="zap" href="#">Quero o meu</a><a class="cta2" href="exemplo/">Ver exemplo →</a>
+</div>
+<div class="fone"><iframe src="exemplo/" title="Exemplo de cardápio"></iframe></div>
+</section>
+<section class="sec">
+<h2>Como funciona</h2>
+<div class="g3">
+<div class="c"><b>1. Você manda o cardápio</b><p>Foto, PDF ou o link do seu Instagram. Nós montamos tudo em até 24h.</p></div>
+<div class="c"><b>2. Recebe seu link</b><p>Coloque na bio do Instagram, no status e na mensagem automática do WhatsApp. Também vai em QR code para a mesa ou o balcão.</p></div>
+<div class="c"><b>3. Pedidos organizados</b><p>Cada pedido chega no seu WhatsApp com total calculado, taxa de entrega e forma de pagamento.</p></div>
+</div>
+</section>
+<section class="sec">
+<div class="preco">
+<div>Um preço só</div>
+<div class="v">R$ 29,90<small>/mês</small></div>
+<ul><li>Zero comissão por pedido</li><li>Montagem do cardápio inclusa</li><li>Alterações de preço e itens quando precisar</li><li>Sem fidelidade — cancele quando quiser</li><li>Funciona em qualquer celular, sem baixar app</li></ul>
+<a class="cta" id="zap2" href="#">Falar no WhatsApp</a>
+</div>
+</section>
+<footer>CardápioZap · Cardápio digital com pedido no WhatsApp</footer>
+</div>
+<script>
+var NUM="CONTATO";var t=encodeURIComponent("Oi! Quero saber mais sobre o cardápio digital CardápioZap.");
+["zap","zap2"].forEach(function(i){document.getElementById(i).href="https://wa.me/"+NUM+"?text="+t});
+</script>
+</body></html>
