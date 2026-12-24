@@ -1,5 +1,6 @@
 (function(){
 "use strict";
+if(window.top!==window.self){document.body.textContent="Abra o painel em cardapiozap.online/painel";return}
 var URLB="https://kxlzvelosohiserjgtde.supabase.co", KEY="sb_publishable_3sJkFXqIOZwuAI713JQuVg_7uVZMkny";
 var ZAP="5589994464611", PAGAR="https://checkout.purincash.com/checkout/7dmtl4uw", SITE="https://cardapiozap.online/";
 var sb=supabase.createClient(URLB,KEY), loja=null, D=null, aba="cardapio", sujo=false, salvando=false, versao=0;
